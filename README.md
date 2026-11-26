@@ -2,6 +2,14 @@
 
 像素风每日饮水记录工具，支持 macOS 菜单栏和 Windows 系统托盘。设置每日目标，通过加减按钮以 100 ml 为单位选择饮水量，点击水杯记录；每天按本地日期重置当日饮水量。记录保存在本机。
 
+## 界面截图
+
+以下为 macOS 应用界面截图，饮水量使用示例数据。Windows 版沿用相同界面素材，尚无 Windows 实机截图。
+
+| 饮水记录 | 每日目标设置 |
+| :---: | :---: |
+| ![macOS 饮水记录面板](docs/screenshots/macos-home.png) | ![macOS 每日目标设置](docs/screenshots/macos-settings.png) |
+
 ## 下载安装
 
 - macOS Apple 芯片，macOS 13 或以上：下载 `installers/喝了吗.dmg`，打开后将应用拖入 Applications。
